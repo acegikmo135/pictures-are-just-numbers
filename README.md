@@ -3,7 +3,7 @@
 A small, hands-on web page that shows how a phone or computer stores **pictures and videos as numbers** (0s and 1s).
 You start with one switch and finish by reading the numbers of a real picture. Works on phones.
 
-Live version: https://pictures-are-numbers.vercel.app/
+Live version: https://acegikmo135.github.io/pictures-are-just-numbers
 
 ## What you do in it (7 steps)
 
