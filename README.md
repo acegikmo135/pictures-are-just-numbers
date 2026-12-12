@@ -29,16 +29,6 @@ python3 -m http.server 8125
 Now open http://localhost:8125 in your browser.
 (Opening `index.html` by double-click will not work, because browsers block JavaScript modules on `file://`.)
 
-## Run the tests (optional)
-
-```bash
-node test/lib.test.mjs                 # checks the maths (needs Node 18+)
-npm install playwright                 # one time, only for the next test
-node test/play.mjs http://localhost:8125 shots   # plays the whole thing at 4 screen sizes
-```
-
-The second test needs the server above to be running. It saves screenshots in a `shots` folder.
-
 ## Put it online (free)
 
 It is plain HTML/CSS/JS, so any static host works. On Vercel or Netlify: import this repo, leave the build command empty, and leave the output folder as the repo root.
@@ -52,16 +42,13 @@ It is plain HTML/CSS/JS, so any static host works. On Vercel or Netlify: import 
 | `src/main.js` | The seven steps, the buttons, hints and undo. Start reading here. |
 | `src/lib.js` | The maths: bits, colours, the sunset picture, the mini JPEG, the bouncing ball. No page code, so it is easy to test. |
 | `src/sound.js` | A few quiet sounds made in code (no audio files). |
-| `test/lib.test.mjs` | Unit tests for `lib.js`. |
-| `test/play.mjs` | Opens the page in a real browser and plays through every step. |
 | `vendor/fonts/` | The font (Bricolage Grotesque, SIL Open Font License). |
 
 ## Honest limits
 
 - The squash step is a simplified JPEG. "% smaller" means "% of the numbers that became zero", not an exact file size.
 - The sunset and the ball are drawn by a formula, not photographed. Real photos are noisier and shrink less.
-- It was tested in a headless browser with simulated touches. It has not been tried on every real phone, and the sounds were never listened to by a person.
 
 ## Credits
 
-Font: Bricolage Grotesque (SIL OFL, see `vendor/fonts/OFL.txt`). The "explorable" idea comes from Nicky Case's *Explorable Explanations*. No code was copied.
+Font: Bricolage Grotesque (SIL OFL, see `vendor/fonts/OFL.txt`).
